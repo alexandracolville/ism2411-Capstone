@@ -8,7 +8,7 @@ Business Questions:
 2. Is there a seasonal pattern in sales across the year, and which month performed best?
 3. How do Customer Segments (Corporate, Consumer, Home Office) differ in total revenue and average order value?
 
-AI Disclosure: Used Gemini to help structure the business questions and debug matplotlib formatting.
+AI Disclosure: Used Geminiy7y7 to help structure the business questions and debug matplotlib formatting.
 """
 
 import pandas as pd
